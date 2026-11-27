@@ -1,12 +1,12 @@
 Below is the list of tracked software support of `Zvbec`, CHECKED means it has been merged into upstream.
 
-* [ ] riscv-opcodes: TDB
+* [ ] riscv-opcodes: TBD
 * [ ] LLVM: https://github.com/wangpc-pp/llvm-project/tree/main-riscv-zvbec
-* [ ] Binutils: TDB
-* [ ] GCC: TDB
-* [ ] Spike: TDB
+* [ ] Binutils: TBD
+* [ ] GCC: TBD
+* [ ] Spike: TBD
 * [ ] QEMU: https://github.com/wangpc-pp/qemu/tree/master-zvbec
-* [ ] Sail: TDB
-* [ ] UDB: TDB
-* [ ] ACT: TDB
-* [ ] Linux: TDB
+* [ ] Sail: TBD
+* [ ] UDB: TBD
+* [ ] ACT: TBD
+* [ ] Linux: TBD
